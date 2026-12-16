@@ -1,0 +1,1 @@
+gfortran -o main main.f90 make_funclist.f90 ratelib.f90 get_T.f90 get_lam.f90 make_A.f90 make_J.f90 matrixlib -fbacktrace -fcheck=all -ffpe-trap=invalid

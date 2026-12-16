@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 #   Run the previously defined implicit method functions and plot
 
 
-imagepath = "C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\CompAstro\\Projects\\Project2\\Plots\\Introduction\\"
+imagepath = "Plots\\Introduction\\"
 
 def f2(y):
     """Get the slope of a known segment around point (y_0, t_0)"""
