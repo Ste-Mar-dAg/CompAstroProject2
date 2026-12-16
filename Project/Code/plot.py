@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 fig, ax = plt.subplots(1,1)
-path = ""
+path = "C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\CompAstro\\Projects\\Project2\\Project\\Plots\\"
 
 data = pd.read_csv("data.txt", sep="\s+", header=None)
 data = data.values
